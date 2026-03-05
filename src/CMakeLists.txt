@@ -1,3 +1,4 @@
+cmake_minimum_required(VERSION 2.8.12)
 #---------------------------------------------------------------------
 cmake_policy( SET CMP0012 NEW )
 if( POLICY CMP0033 )
@@ -565,7 +566,7 @@ endif()
 # Save library dependencies.
 # The library dependencies file.
 set( elxLIBRARY_DEPENDS_FILE ${elastix_BINARY_DIR}/elxLibraryDepends.cmake )
-export_library_dependencies( ${elxLIBRARY_DEPENDS_FILE} )
+# export_library_dependencies removed (CMP0033, CMake >= 3.28)
 
 # The "use" file.
 set( elxUSE_FILE ${elastix_BINARY_DIR}/UseElastix.cmake )
